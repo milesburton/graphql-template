@@ -11,7 +11,7 @@
     "graphql": "^16.6.0"
   },
   "devDependencies": {
-    "vite": "^6.4.2",
+    "vite": "^6.4.3",
     "@graphql-codegen/cli": "^5.0.4",
     "@graphql-codegen/typescript-react-apollo": "^4.4.2",
     "@graphql-codegen/typescript": "^4.1.3",

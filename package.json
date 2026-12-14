@@ -9,7 +9,7 @@
     "deploy": "netlify deploy --prod"
   },
   "devDependencies": {
-    "concurrently": "^9.0.0",
+    "concurrently": "^9.2.5",
     "netlify-cli": "^27.29.0"
   }
 }
